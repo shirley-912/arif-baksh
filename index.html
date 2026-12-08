@@ -1,0 +1,1296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Arif Baksh · Besmatch Crosswest Group</title>
+  <meta name="description" content="Arif Baksh, Associate Broker in New York and Salesperson in Connecticut, Besmatch Crosswest Group.">
+  <meta property="og:title" content="Arif Baksh · Besmatch Crosswest Group">
+  <meta property="og:description" content="Arif Baksh, Associate Broker in New York and Salesperson in Connecticut, Besmatch Crosswest Group.">
+  <meta property="og:image" content="arif-portrait.png">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Arif Baksh · Besmatch Crosswest Group">
+  <meta name="twitter:description" content="Arif Baksh, Associate Broker in New York and Salesperson in Connecticut, Besmatch Crosswest Group.">
+  <meta name="twitter:image" content="arif-portrait.png">
+  <meta name="theme-color" content="#F6F4F0">
+  <link rel="icon" href="arif-portrait.png" type="image/png">
+  <style>
+    :root {
+      --bg: #F6F4F0;
+      --surface: #FFFFFF;
+      --ink: #1C1C1C;
+      --ink-soft: #5A5A5A;
+      --ink-faint: #8A867F;
+      --navy: #0B2545;
+      --navy-deep: #081B33;
+      --line: #E3DFD7;
+      --serif: "Iowan Old Style", Palatino, "Palatino Linotype", "Times New Roman", Georgia, serif;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+    }
+
+    body {
+      min-height: 100dvh;
+      min-height: 100vh;
+    }
+
+    a { color: inherit; }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .wrap {
+      width: 100%;
+      max-width: 430px;
+      margin: 0 auto;
+      min-height: 100dvh;
+      min-height: 100vh;
+      padding: calc(20px + env(safe-area-inset-top)) 28px calc(36px + env(safe-area-inset-bottom));
+      display: flex;
+      flex-direction: column;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 28px;
+      opacity: 0;
+      animation: rise 0.7s ease 0.05s forwards;
+    }
+
+    .wordmark {
+      font-family: var(--serif);
+      font-size: 13px;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--navy);
+      line-height: 1;
+    }
+
+    .quick {
+      display: flex;
+      gap: 8px;
+    }
+
+    .icon-btn {
+      width: 40px;
+      height: 40px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--navy);
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      background: var(--surface);
+      text-decoration: none;
+      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .icon-btn:hover,
+    .icon-btn:focus-visible {
+      border-color: var(--navy);
+      outline: none;
+    }
+
+    .icon-btn:active {
+      transform: scale(0.96);
+      background: var(--bg);
+    }
+
+    .icon-btn svg {
+      width: 17px;
+      height: 17px;
+      display: block;
+    }
+
+    .identity {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      opacity: 0;
+      animation: rise 0.8s ease 0.16s forwards;
+    }
+
+    body.is-saved .topbar {
+      margin-bottom: 16px;
+    }
+
+    body.is-saved .portrait-frame {
+      width: 120px;
+      height: 120px;
+      margin-bottom: 14px;
+    }
+
+    body.is-saved .card {
+      margin-top: 16px;
+    }
+
+    body.is-saved .actions {
+      margin-top: 16px;
+    }
+
+    body.is-saved .bubble {
+      padding: 14px 16px 15px;
+    }
+
+    body.is-saved h1 {
+      font-size: 1.75rem;
+    }
+
+    body.is-saved .option {
+      min-height: 52px;
+      padding: 11px 2px;
+    }
+
+    body.is-saved .license {
+      padding-top: 16px;
+    }
+
+    body.is-saved .wrap {
+      padding-bottom: calc(20px + env(safe-area-inset-bottom));
+    }
+
+    .portrait-frame {
+      width: 168px;
+      height: 168px;
+      border-radius: 50%;
+      padding: 3px;
+      background: var(--bg);
+      box-shadow: 0 0 0 1px var(--navy);
+      margin-bottom: 22px;
+      transition: width 0.45s ease, height 0.45s ease, margin-bottom 0.45s ease;
+    }
+
+    .portrait-frame img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 14%;
+      display: block;
+    }
+
+    h1 {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: 2.05rem;
+      letter-spacing: -0.025em;
+      line-height: 1.1;
+      color: var(--ink);
+    }
+
+    .title {
+      margin-top: 8px;
+      font-size: 0.72rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+      font-weight: 500;
+    }
+
+    .company {
+      margin-top: 6px;
+      font-size: 0.95rem;
+      color: var(--ink);
+      font-weight: 400;
+    }
+
+    .web {
+      margin-top: 6px;
+      font-size: 0.82rem;
+      color: var(--ink-soft);
+      text-decoration: none;
+      letter-spacing: 0.01em;
+    }
+
+    .web:hover,
+    .web:focus-visible {
+      color: var(--navy);
+      outline: none;
+    }
+
+    .card {
+      margin-top: 28px;
+      opacity: 0;
+      animation: rise 0.8s ease 0.38s forwards;
+    }
+
+    .bubble {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      padding: 16px 18px 18px;
+      box-shadow: 0 1px 1px rgba(28, 28, 28, 0.03), 0 10px 28px rgba(28, 28, 28, 0.04);
+    }
+
+    .bubble-label {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .mark {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: #fff;
+      font-family: var(--serif);
+      font-size: 11px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+
+    .who {
+      font-size: 0.68rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--ink-faint);
+      font-weight: 500;
+    }
+
+    .bubble-body {
+      position: relative;
+    }
+
+    .bubble-sizer,
+    .bubble-typed {
+      font-family: var(--serif);
+      font-size: 1.05rem;
+      line-height: 1.55;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+    }
+
+    .bubble-sizer {
+      visibility: hidden;
+    }
+
+    .bubble-typed {
+      position: absolute;
+      inset: 0;
+    }
+
+    .bubble-typed::after {
+      content: "";
+      display: inline-block;
+      width: 1px;
+      height: 0.9em;
+      margin-left: 1px;
+      background: var(--navy);
+      vertical-align: -0.1em;
+      animation: blink 1s steps(1, end) infinite;
+    }
+
+    .bubble-typed.is-done::after {
+      display: none;
+    }
+
+    body.is-saved .bubble-sizer {
+      display: none;
+    }
+
+    body.is-saved .bubble-typed {
+      position: static;
+    }
+
+    .actions {
+      margin-top: 22px;
+    }
+
+    .save-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 54px;
+      padding: 14px 20px;
+      background: var(--navy);
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+      border-radius: 2px;
+      border: 1px solid var(--navy);
+      opacity: 0;
+      transform: translateY(8px);
+      pointer-events: none;
+      transition: background 0.2s ease, transform 0.2s ease, opacity 0.45s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .save-btn.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+
+    .save-btn:hover,
+    .save-btn:focus-visible {
+      background: var(--navy-deep);
+      outline: none;
+    }
+
+    .save-btn:active {
+      transform: scale(0.985);
+    }
+
+    .after {
+      display: none;
+      margin-top: 16px;
+    }
+
+    body.is-saved .after {
+      display: block;
+      animation: rise 0.55s ease both;
+    }
+
+    .option-list {
+      list-style: none;
+      border-top: 1px solid var(--line);
+    }
+
+    .option-list li {
+      border-bottom: 1px solid var(--line);
+    }
+
+    .option {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-height: 58px;
+      padding: 14px 2px;
+      text-decoration: none;
+      color: var(--ink);
+      -webkit-tap-highlight-color: transparent;
+      transition: color 0.2s ease;
+    }
+
+    .option:hover,
+    .option:focus-visible {
+      color: var(--navy);
+      outline: none;
+    }
+
+    .option:active {
+      opacity: 0.7;
+    }
+
+    .option-icon {
+      width: 36px;
+      height: 36px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      color: var(--navy);
+      background: var(--surface);
+    }
+
+    .option-icon svg {
+      width: 16px;
+      height: 16px;
+      display: block;
+    }
+
+    .option-label {
+      flex: 1;
+      font-size: 0.95rem;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+      line-height: 1.3;
+      color: var(--ink);
+    }
+
+    .option:hover .option-label,
+    .option:focus-visible .option-label {
+      color: var(--navy);
+    }
+
+    .chevron {
+      color: var(--ink-faint);
+      flex-shrink: 0;
+    }
+
+    .mail-alt {
+      display: block;
+      margin-top: 14px;
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--ink-soft);
+      text-decoration: none;
+      letter-spacing: 0.02em;
+    }
+
+    .mail-alt:hover,
+    .mail-alt:focus-visible {
+      color: var(--navy);
+      outline: none;
+    }
+
+    .license {
+      margin-top: auto;
+      padding-top: 28px;
+      text-align: center;
+      font-size: 0.7rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-faint);
+      opacity: 0;
+      animation: rise 0.8s ease 0.7s forwards;
+    }
+
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .topbar,
+      .identity,
+      .card,
+      .license,
+      body.is-saved .after {
+        animation: none;
+        opacity: 1;
+        transform: none;
+      }
+      .save-btn {
+        transition: none;
+      }
+      .save-btn.is-visible {
+        transform: none;
+      }
+      .bubble-typed::after {
+        animation: none;
+        display: none;
+      }
+      .portrait-frame {
+        transition: none;
+      }
+    }
+
+
+    .title {
+      line-height: 1.7;
+    }
+
+    /* Audio controls in the message card header */
+    .bubble-label {
+      justify-content: space-between;
+      min-height: 32px;
+    }
+
+    .bubble-label .who {
+      color: var(--navy);
+    }
+
+    .voice[hidden] {
+      display: none;
+    }
+
+    .voice {
+      display: flex;
+      gap: 6px;
+      margin: -6px -8px -6px 0;
+    }
+
+    .voice-btn {
+      width: 32px;
+      height: 32px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+      border: 1px solid transparent;
+      border-radius: 50%;
+      background: transparent;
+      color: var(--navy);
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .voice-btn:hover,
+    .voice-btn:focus-visible {
+      border-color: var(--line);
+      background: var(--bg);
+      outline: none;
+    }
+
+    .voice-btn svg {
+      width: 17px;
+      height: 17px;
+      display: block;
+    }
+
+    .voice-btn .ico-off,
+    .voice-btn.is-muted .ico-on {
+      display: none;
+    }
+
+    .voice-btn.is-muted .ico-off {
+      display: block;
+    }
+
+    .voice-btn.is-muted {
+      color: var(--ink-faint);
+    }
+
+    .voice-btn.is-speaking .ico-on {
+      animation: pulse 1.4s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.45; }
+    }
+
+    /* Tap-to-start gate */
+    .gate {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 32px;
+      background: var(--bg);
+      opacity: 1;
+      transition: opacity 0.55s ease, visibility 0s linear 0s;
+    }
+
+    .gate.is-hidden {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.55s ease, visibility 0s linear 0.55s;
+    }
+
+    .gate-inner {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      opacity: 0;
+      animation: rise 0.8s ease 0.1s forwards;
+    }
+
+    .gate.is-hidden .gate-inner {
+      animation: none;
+    }
+
+    .gate-wordmark {
+      font-family: var(--serif);
+      font-size: 13px;
+      letter-spacing: 0.34em;
+      text-transform: uppercase;
+      color: var(--navy);
+      margin-bottom: 44px;
+      padding-left: 0.34em;
+    }
+
+    .gate-btn {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      border: 1px solid var(--navy);
+      background: var(--navy);
+      color: #fff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 0 0 10px rgba(11, 37, 69, 0.05), 0 14px 34px rgba(11, 37, 69, 0.18);
+      -webkit-tap-highlight-color: transparent;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .gate-btn:hover,
+    .gate-btn:focus-visible {
+      background: var(--navy-deep);
+      outline: none;
+    }
+
+    .gate-btn:active {
+      transform: scale(0.96);
+    }
+
+    .gate-btn svg {
+      width: 30px;
+      height: 30px;
+      margin-left: 4px;
+      display: block;
+    }
+
+    .gate-title {
+      margin-top: 30px;
+      font-family: var(--serif);
+      font-size: 1.6rem;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+    }
+
+    .gate-sub {
+      margin-top: 8px;
+      font-size: 0.82rem;
+      letter-spacing: 0.04em;
+      color: var(--ink-soft);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .gate,
+      .gate-inner,
+      .voice-btn.is-speaking .ico-on,
+      .gate-btn::before {
+        animation: none;
+        transition: none;
+      }
+      .gate-inner { opacity: 1; }
+    }
+
+
+    /* Big pulsing "Tap to play" button */
+    .gate-btn {
+      width: auto;
+      height: auto;
+      min-height: 84px;
+      border-radius: 999px;
+      padding: 0 46px 0 38px;
+      gap: 14px;
+      position: relative;
+      font-family: var(--sans);
+      font-size: 1.35rem;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+    }
+
+    .gate-btn::before {
+      content: "";
+      position: absolute;
+      inset: -2px;
+      border-radius: 999px;
+      border: 2px solid var(--navy);
+      opacity: 0;
+      animation: gatePulse 2.2s ease-out infinite;
+      pointer-events: none;
+    }
+
+    .gate-btn-label {
+      line-height: 1;
+      white-space: nowrap;
+    }
+
+    @keyframes gatePulse {
+      0% { transform: scale(1); opacity: 0.55; }
+      70% { transform: scale(1.18, 1.45); opacity: 0; }
+      100% { transform: scale(1.18, 1.45); opacity: 0; }
+    }
+
+    .gate-sub {
+      margin-top: 34px;
+    }
+
+    /* Labeled "Play again" button */
+    .replay-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      height: 34px;
+      padding: 0 14px 0 11px;
+      border: 1px solid var(--navy);
+      border-radius: 999px;
+      background: var(--navy);
+      color: #fff;
+      font-family: var(--sans);
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .replay-btn:hover,
+    .replay-btn:focus-visible {
+      background: var(--navy-deep);
+      outline: none;
+    }
+
+    .replay-btn:active {
+      transform: scale(0.97);
+    }
+
+    .replay-btn svg {
+      width: 13px;
+      height: 13px;
+      display: block;
+    }
+
+    .replay-btn.is-speaking svg {
+      animation: pulse 1.4s ease-in-out infinite;
+    }
+
+    @media (min-width: 500px) {
+      body { background: #EFECE6; }
+      .wrap {
+        min-height: auto;
+        margin: 40px auto;
+        padding: 32px 36px 40px;
+        background: var(--bg);
+        border: 1px solid var(--line);
+        box-shadow: 0 16px 50px rgba(28, 28, 28, 0.06);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="gate" id="gate">
+    <div class="gate-inner">
+      <p class="gate-wordmark">Besmatch</p>
+      <button class="gate-btn" id="gate-btn" type="button" aria-label="Tap to play the message">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.6v12.8c0 .8.9 1.3 1.6.9l10-6.4c.6-.4.6-1.4 0-1.8l-10-6.4C8.9 4.3 8 4.8 8 5.6Z"/></svg>
+        <span class="gate-btn-label">Tap to play</span>
+      </button>
+      <p class="gate-sub">A message for Arif</p>
+    </div>
+  </div>
+  <main class="wrap">
+    <header class="topbar">
+      <span class="wordmark">Besmatch</span>
+      <div class="quick">
+        <a class="icon-btn" href="tel:+19142054912" aria-label="Call Arif">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/>
+          </svg>
+        </a>
+        <a class="icon-btn" href="sms:+19142054912" aria-label="Text Arif">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+          </svg>
+        </a>
+      </div>
+    </header>
+
+    <section class="identity">
+      <div class="portrait-frame">
+        <img src="arif-portrait.png" alt="Portrait of Arif Baksh" width="434" height="500">
+      </div>
+      <h1>Arif Baksh</h1>
+      <p class="title">Associate Broker, New York<br>Salesperson, Connecticut</p>
+      <p class="company">Besmatch Crosswest Group</p>
+      <a class="web" href="https://besmatchcw.com" target="_blank" rel="noopener noreferrer">besmatchcw.com</a>
+    </section>
+
+    <section class="card" aria-label="Demo message for Arif">
+      <div class="bubble">
+        <div class="bubble-label">
+          <span class="who">Demo for Arif</span>
+          <div class="voice" id="voice">
+            <button class="replay-btn" id="replay" type="button" aria-label="Play the message again" title="Play again">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.6v12.8c0 .8.9 1.3 1.6.9l10-6.4c.6-.4.6-1.4 0-1.8l-10-6.4C8.9 4.3 8 4.8 8 5.6Z"/></svg>
+              <span>Play again</span>
+            </button>
+            <button class="voice-btn" id="mute" type="button" aria-label="Mute voice" aria-pressed="false" title="Mute">
+              <svg class="ico-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M11 5.5 6.5 9H4v6h2.5L11 18.5v-13Z"/>
+                <path d="M14.5 9.5a3.5 3.5 0 0 1 0 5"/>
+                <path d="M17 7a7 7 0 0 1 0 10"/>
+              </svg>
+              <svg class="ico-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M11 5.5 6.5 9H4v6h2.5L11 18.5v-13Z"/>
+                <path d="m15.5 9.5 5 5"/>
+                <path d="m20.5 9.5-5 5"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+        <p class="sr-only" id="greet-full">Hey Arif! I'm demoing options for your upgraded QR metal card. Isn't this cool? Save your contact, and on to the next screen.</p>
+        <div class="bubble-body">
+          <p class="bubble-sizer" aria-hidden="true" id="sizer">Hey Arif! I'm demoing options for your upgraded QR metal card. Isn't this cool? Save your contact, and on to the next screen.</p>
+          <p class="bubble-typed" id="typed" aria-hidden="true"></p>
+        </div>
+      </div>
+
+      <div class="actions">
+        <a class="save-btn" id="save" href="arif-baksh.vcf" download="arif-baksh.vcf" type="text/vcard">Save Arif's Contact</a>
+      </div>
+
+      <div class="after" id="after" hidden>
+        <ul class="option-list">
+          <li>
+            <a class="option" href="https://besmatchcw.com/featured-listing" target="_blank" rel="noopener noreferrer">
+              <span class="option-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 19.25V9.8L12 4.75l7 5.05v9.45"/>
+                  <path d="M9.5 19.25v-5.5h5v5.5"/>
+                </svg>
+              </span>
+              <span class="option-label">Browse Arif's Current Listings</span>
+              <svg class="chevron" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6 3.5 11 8 6 12.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="option" href="https://besmatchcw.com/evaluation" target="_blank" rel="noopener noreferrer">
+              <span class="option-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4.75 19.25h14.5"/>
+                  <path d="M6.5 19.25v-6.5h3.25v6.5"/>
+                  <path d="M10.75 19.25v-9.5h3.25v9.5"/>
+                  <path d="M15 19.25V7.5h3.25v11.75"/>
+                </svg>
+              </span>
+              <span class="option-label">What's My Home Worth?</span>
+              <svg class="chevron" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6 3.5 11 8 6 12.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="option" href="sms:+19142054912?&body=Hi%20Arif%2C%20I%27d%20like%20to%20book%20an%20appointment.">
+              <span class="option-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4.75" y="5.25" width="14.5" height="13.5" rx="1.5"/>
+                  <path d="M8 3.75v3"/>
+                  <path d="M16 3.75v3"/>
+                  <path d="M4.75 9.25h14.5"/>
+                </svg>
+              </span>
+              <span class="option-label">Book an Appointment with Arif</span>
+              <svg class="chevron" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6 3.5 11 8 6 12.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </li>
+        </ul>
+        <a class="mail-alt" href="mailto:ArifB@BesmatchCW.com?subject=Appointment%20with%20Arif&amp;body=Hi%20Arif%2C%20I%27d%20like%20to%20book%20an%20appointment.">Or Email Arif</a>
+      </div>
+    </section>
+
+    <p class="license">Licensed in New York and Connecticut</p>
+  </main>
+
+  <script>
+    (function () {
+      var GREET = "Hey Arif! I'm demoing options for your upgraded QR metal card. Isn't this cool? Save your contact, and on to the next screen.";
+      var THANKS = "You're all set. Arif's contact should now be on your phone. What would you like to do next?";
+
+      var typed = document.getElementById("typed");
+      var greetFull = document.getElementById("greet-full");
+      var save = document.getElementById("save");
+      var after = document.getElementById("after");
+      var gate = document.getElementById("gate");
+      var gateBtn = document.getElementById("gate-btn");
+      var voiceBox = document.getElementById("voice");
+      var replayBtn = document.getElementById("replay");
+      var muteBtn = document.getElementById("mute");
+
+      var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var previewSaved = /(?:\?|&)state=saved(?:&|$)/.test(location.search);
+      var previewWelcome = /(?:\?|&)screen=welcome(?:&|$)/.test(location.search);
+
+      var synth = window.speechSynthesis;
+      var canSpeak = !!(synth && window.SpeechSynthesisUtterance);
+      var muted = false;
+      var started = false;
+      var saved = false;
+
+      var typeTimer = null;
+      var fallbackTimer = null;
+      var syncTimer = null;
+      var typedPos = 0;
+      var speechActive = false;
+      var boundarySeen = false;
+      var utter = null;
+
+      /* ---------- typing ---------- */
+      function showSave() {
+        typed.classList.add("is-done");
+        save.classList.add("is-visible");
+      }
+
+      function stopTyping() {
+        if (typeTimer) { clearTimeout(typeTimer); typeTimer = null; }
+      }
+
+      function finishTyping() {
+        stopTyping();
+        typedPos = GREET.length;
+        typed.textContent = GREET;
+        showSave();
+      }
+
+      // Natural typing rhythm: small pauses after punctuation.
+      function weight(ch, next) {
+        if (ch === "." && next === ".") return 1.6;
+        if (ch === "." || ch === "!" || ch === "?") return 7;
+        if (ch === ",") return 4;
+        if (ch === " ") return 1.3;
+        return 1;
+      }
+
+      function runTyping(from, totalMs) {
+        stopTyping();
+        typedPos = from;
+        typed.textContent = GREET.slice(0, typedPos);
+        typed.classList.remove("is-done");
+        if (reduced) { finishTyping(); return; }
+        var total = 0, i;
+        for (i = from; i < GREET.length; i++) total += weight(GREET.charAt(i), GREET.charAt(i + 1));
+        var unit = totalMs / Math.max(total, 1);
+        function tick() {
+          if (typedPos >= GREET.length) { finishTyping(); return; }
+          var ch = GREET.charAt(typedPos);
+          typedPos += 1;
+          typed.textContent = GREET.slice(0, typedPos);
+          typeTimer = setTimeout(tick, unit * weight(ch, GREET.charAt(typedPos)));
+        }
+        tick();
+      }
+
+      // Follow the spoken word when the browser reports word boundaries.
+      function catchUpTo(target) {
+        if (syncTimer) { clearInterval(syncTimer); syncTimer = null; }
+        target = Math.min(target, GREET.length);
+        if (target <= typedPos) return;
+        var gap = target - typedPos;
+        var step = Math.max(16, Math.min(45, 260 / gap));
+        syncTimer = setInterval(function () {
+          if (typedPos >= target) { clearInterval(syncTimer); syncTimer = null; return; }
+          typedPos += 1;
+          typed.textContent = GREET.slice(0, typedPos);
+          if (typedPos >= GREET.length) showSave();
+        }, step);
+      }
+
+      /* ---------- voice ---------- */
+      function pickVoice() {
+        var voices = [];
+        try { voices = synth.getVoices() || []; } catch (e) { voices = []; }
+        var prefs = ["samantha", "google us english", "ava", "allison", "natural"];
+        var i, j, name;
+        for (i = 0; i < prefs.length; i++) {
+          for (j = 0; j < voices.length; j++) {
+            name = (voices[j].name || "").toLowerCase();
+            if (name.indexOf(prefs[i]) !== -1 && /^en/i.test(voices[j].lang || "")) return voices[j];
+          }
+        }
+        for (j = 0; j < voices.length; j++) {
+          if ((voices[j].lang || "").replace("_", "-") === "en-US" && voices[j].default) return voices[j];
+        }
+        for (j = 0; j < voices.length; j++) {
+          if ((voices[j].lang || "").replace("_", "-") === "en-US") return voices[j];
+        }
+        return null;
+      }
+
+      var voicesReady = false;
+      var pendingVoiceRetry = null;
+      var errored = false;
+      function refreshVoices() {
+        try { voicesReady = !!synth && (synth.getVoices() || []).length > 0; } catch (e) { voicesReady = false; }
+      }
+      if (canSpeak) {
+        refreshVoices();
+        if (typeof synth.addEventListener === "function") {
+          synth.addEventListener("voiceschanged", refreshVoices);
+        } else {
+          synth.onvoiceschanged = refreshVoices;
+        }
+      }
+
+      function setSpeakingUI(on) {
+        replayBtn.classList.toggle("is-speaking", !!on);
+      }
+
+      function stopSpeech() {
+        speechActive = false;
+        utter = null;
+        if (pendingVoiceRetry && synth && typeof synth.removeEventListener === "function") {
+          try { synth.removeEventListener("voiceschanged", pendingVoiceRetry); } catch (e) {}
+        }
+        pendingVoiceRetry = null;
+        if (fallbackTimer) { clearTimeout(fallbackTimer); fallbackTimer = null; }
+        if (canSpeak) {
+          try { if (synth.speaking || synth.pending) synth.cancel(); } catch (e) {}
+        }
+        setSpeakingUI(false);
+      }
+
+      function speak(onDone) {
+        stopSpeech();
+        if (!canSpeak || muted) { if (onDone) onDone(false); return; }
+        var u = new SpeechSynthesisUtterance(GREET);
+        utter = u;
+        errored = false;
+        u.lang = "en-US";
+        u.rate = 1.0;
+        u.pitch = 1.0;
+        var v = pickVoice();
+        if (v) {
+          try { u.voice = v; } catch (e) {}
+          if (v.lang) u.lang = v.lang;
+        }
+        var began = false;
+        speechActive = true;
+        boundarySeen = false;
+
+        u.onstart = function () { began = true; removeVoiceRetry(); setSpeakingUI(true); };
+
+        u.onboundary = function (ev) {
+          if (utter !== u) return;
+          if (saved) return;
+          began = true;
+          boundarySeen = true;
+          stopTyping();
+          var idx = ev.charIndex || 0;
+          var end = idx + (ev.charLength || 0);
+          if (!ev.charLength) {
+            end = idx;
+            while (end < GREET.length && !/\s/.test(GREET.charAt(end))) end += 1;
+          }
+          catchUpTo(end);
+        };
+
+        u.onend = function () {
+          if (utter !== u) return;
+          speechActive = false;
+          setSpeakingUI(false);
+          if (onDone) onDone(true);
+        };
+
+        // Retry once, and only when a retry is likely to work: the voice list arriving
+        // (voiceschanged), or a silent stall while voices exist. A "synthesis-failed" while no
+        // voices are listed means there is no speech engine, so retrying would only repeat it.
+        var retried = false;
+        function hasVoices() {
+          try { return (synth.getVoices() || []).length > 0; } catch (e) { return false; }
+        }
+        function removeVoiceRetry() {
+          if (pendingVoiceRetry && typeof synth.removeEventListener === "function") {
+            try { synth.removeEventListener("voiceschanged", pendingVoiceRetry); } catch (e) {}
+          }
+          pendingVoiceRetry = null;
+        }
+        function retrySpeak() {
+          if (retried || utter !== u || began || muted) return;
+          retried = true;
+          removeVoiceRetry();
+          var v2 = pickVoice();
+          if (v2) { try { u.voice = v2; } catch (e) {} }
+          // Only cancel if something is actually queued; never cancel right before a fresh speak otherwise.
+          try { if (synth.pending && !synth.speaking) synth.cancel(); } catch (e) {}
+          try { synth.speak(u); } catch (e) {}
+        }
+        function giveUp() {
+          if (utter !== u || began) return;
+          speechActive = false;
+          setSpeakingUI(false);
+          removeVoiceRetry();
+          if (onDone) onDone(false);
+        }
+        function giveUpUnlessSpeaking() {
+          if (utter !== u || began || synth.speaking) return;
+          giveUp();
+        }
+        u.onerror = function (ev) {
+          if (utter !== u) return;
+          var err = ev && ev.error;
+          if (began || err === "interrupted" || err === "canceled") {
+            removeVoiceRetry();
+            speechActive = false;
+            setSpeakingUI(false);
+            if (onDone) onDone(began);
+            return;
+          }
+          if (!retried && hasVoices()) {
+            setTimeout(retrySpeak, 80);
+            return;
+          }
+          if (!retried) {
+            // No voices listed yet: keep waiting for voiceschanged, then give up so typing still finishes.
+            if (fallbackTimer) clearTimeout(fallbackTimer);
+            fallbackTimer = setTimeout(giveUpUnlessSpeaking, 6000);
+            return;
+          }
+          giveUp();
+        };
+        pendingVoiceRetry = function () {
+          refreshVoices();
+          setTimeout(function () {
+            if (utter !== u || began || retried || synth.speaking) return;
+            if (!hasVoices()) return;
+            // If our utterance is still queued and pending, it will start on its own.
+            if (synth.pending && !errored) return;
+            retrySpeak();
+          }, 150);
+        };
+        if (typeof synth.addEventListener === "function") {
+          synth.addEventListener("voiceschanged", pendingVoiceRetry);
+        }
+
+        var prevOnError = u.onerror;
+        u.onerror = function (ev) { errored = true; prevOnError(ev); };
+
+        try {
+          synth.speak(u);
+          setSpeakingUI(true);
+        } catch (e) {
+          speechActive = false;
+          setSpeakingUI(false);
+          if (onDone) onDone(false);
+          return;
+        }
+
+        // Silent stall: queued but never started.
+        fallbackTimer = setTimeout(function () {
+          if (utter !== u || began || synth.speaking) return;
+          if (!retried && hasVoices()) {
+            retrySpeak();
+            fallbackTimer = setTimeout(giveUpUnlessSpeaking, 2500);
+            return;
+          }
+          if (!retried && !hasVoices()) {
+            fallbackTimer = setTimeout(giveUpUnlessSpeaking, 6000);
+            return;
+          }
+          giveUpUnlessSpeaking();
+        }, 1500);
+      }
+
+      /* ---------- welcome: voice + typing together ---------- */
+      function playWelcome(retype) {
+        var shouldType = retype && !saved;
+        if (shouldType) {
+          stopTyping();
+          if (syncTimer) { clearInterval(syncTimer); syncTimer = null; }
+          typedPos = 0;
+          typed.textContent = "";
+        }
+        var estMs = Math.max(6000, GREET.length * 62);
+        if (!canSpeak || muted) {
+          if (shouldType) runTyping(0, reduced ? 0 : 4200);
+          return;
+        }
+        if (shouldType && !reduced) runTyping(0, estMs);
+        else if (shouldType) finishTyping();
+        speak(function (spoke) {
+          if (saved) return;
+          if (spoke) {
+            // Voice finished: make sure the full text is visible.
+            if (syncTimer) { clearInterval(syncTimer); syncTimer = null; }
+            if (typedPos < GREET.length) catchUpTo(GREET.length);
+          } else if (shouldType && !boundarySeen) {
+            // Speech never played: continue with the normal typing pace.
+            if (typedPos < GREET.length) runTyping(typedPos, 4200 * (1 - typedPos / GREET.length));
+          }
+        });
+      }
+
+      function hideGate() {
+        gate.classList.add("is-hidden");
+        gate.setAttribute("aria-hidden", "true");
+      }
+
+      function start() {
+        if (started) return;
+        started = true;
+        hideGate();
+        playWelcome(true);
+      }
+
+      function showSaved() {
+        saved = true;
+        document.body.classList.add("is-saved");
+        after.hidden = false;
+        stopTyping();
+        if (syncTimer) { clearInterval(syncTimer); syncTimer = null; }
+        typed.textContent = THANKS;
+        typed.classList.add("is-done");
+        save.classList.add("is-visible");
+        if (greetFull) greetFull.textContent = THANKS;
+      }
+
+      /* ---------- controls ---------- */
+      gateBtn.addEventListener("click", start);
+      gate.addEventListener("click", function (ev) {
+        if (ev.target === gate || gate.contains(ev.target)) start();
+      });
+
+      replayBtn.addEventListener("click", function () {
+        if (!started) { start(); return; }
+        // While muted, replay only re-types the message (no voice).
+        playWelcome(!saved);
+      });
+
+      function setMuted(m) {
+        muted = m;
+        muteBtn.classList.toggle("is-muted", muted);
+        muteBtn.setAttribute("aria-pressed", muted ? "true" : "false");
+        muteBtn.setAttribute("aria-label", muted ? "Unmute voice" : "Mute voice");
+        muteBtn.setAttribute("title", muted ? "Unmute" : "Mute");
+        if (muted) stopSpeech();
+      }
+
+      muteBtn.addEventListener("click", function () {
+        setMuted(!muted);
+      });
+
+      save.addEventListener("click", function () {
+        showSaved();
+      });
+
+      /* ---------- initial state ---------- */
+      if (!canSpeak) {
+        voiceBox.hidden = true;
+      }
+
+      if (previewSaved) {
+        started = true;
+        hideGate();
+        showSaved();
+      } else if (previewWelcome || !canSpeak) {
+        started = true;
+        hideGate();
+        if (reduced) { finishTyping(); }
+        else { runTyping(0, 4200); }
+      } else {
+        // Wait behind the tap-to-start screen.
+        typed.textContent = "";
+        setTimeout(function () { if (!started) gateBtn.focus({ preventScroll: true }); }, 50);
+      }
+    })();
+  </script>
+</body>
+</html>
